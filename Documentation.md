@@ -1,5 +1,8 @@
 # cx-inventory
 
+## Table of Contents
+[About Us](https://github.com/CodeXive/cx-inventory-docs/wiki/Documentation#about-us)
+
 ## Configuration
 ```lua
 ------------------------------------------------------------------------------
