@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-[Configuration](https://github.com/CodeXive/cx-inventory-docs/wiki/Documentation#configuration
+[Configuration](https://github.com/CodeXive/cx-inventory-docs/wiki/Documentation#configuration)
 [About Us](https://github.com/CodeXive/cx-inventory-docs/wiki/Documentation#about-us)
 
 ## Configuration
