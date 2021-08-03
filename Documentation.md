@@ -1,5 +1,3 @@
-# cx-inventory
-
 ## Table of Contents
 
 - [Configuration](https://github.com/CodeXive/cx-inventory-docs/wiki/Documentation#configuration)
